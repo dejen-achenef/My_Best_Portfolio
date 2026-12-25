@@ -79,11 +79,11 @@ const Experience = () => {
       role: "Full Stack Software Engineer",
       location: "Addis Ababa, Ethiopia",
       achievements: [
+        "Built an AI-powered Property Management system for managing properties, tenants, leases, and payments — Go/Node.js backend, React frontend, with PostgreSQL and Redis for storage and caching.",
         "Built a multi-tenant content management platform — Go microservices for backend APIs, Node.js/Express for content delivery and notifications, and a React dashboard with role-based access for admins, editors, and viewers; PostgreSQL and Redis for storage and caching.",
-        "Built a real-time fleet management and logistics system — high-performance route calculations in Go, Express APIs for mobile integration, and WebSocket live location updates.",
-        "Delivered a React analytics dashboard with interactive maps and real-time delivery tracking, following Agile practices and clean, maintainable architecture.",
+        "Built a real-time fleet management and logistics system — high-performance route calculations in Go, Express APIs for mobile integration, and WebSocket live location updates, with a React dashboard providing interactive maps and analytics.",
       ],
-      techStack: ["Go", "Node.js", "Express", "React", "PostgreSQL", "Redis", "WebSockets"],
+      techStack: ["Go", "Node.js", "Express", "React", "PostgreSQL", "Redis", "WebSockets", "AI"],
     },
     {
       date: "01/2024 – 02/2025",
@@ -92,10 +92,11 @@ const Experience = () => {
       location: "Addis Ababa, Ethiopia",
       achievements: [
         "Designed and built a multi-tenant LMS SaaS — Django/DRF backend with tenant-based architecture and role-based access for admins, teachers, and students, plus video progress tracking, examinations, and grading; Celery + Redis for async processing; React frontend; Dockerized deployment.",
+        "Built a complete e-learning platform — course and lesson management, enrollments, quizzes, progress tracking, and certificates; NestJS backend with a React frontend, PostgreSQL, and Redis.",
         "Built a real-time trading and analytics platform — FastAPI backend with WebSocket live market updates, automated alerts and report generation, and a Next.js dashboard with real-time charts and data visualization (PostgreSQL, Redis, Celery, Docker).",
-        "Collaborated with designers, backend engineers, and stakeholders to deliver reliable, high-performance applications end to end — from database architecture to deployment workflows.",
+        "Built a telehealth platform with live doctor–patient video consultations on a Flutter app — patients book appointments while doctors set availability and pricing; Go backend with self-hosted Jitsi powering the real-time video.",
       ],
-      techStack: ["Django", "FastAPI", "Next.js", "React", "PostgreSQL", "Redis", "Celery", "Docker"],
+      techStack: ["NestJS", "Django", "FastAPI", "Go", "Next.js", "React", "Flutter", "PostgreSQL", "Redis", "Celery", "Docker", "Jitsi"],
     },
   ];
 
