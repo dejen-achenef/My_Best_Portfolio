@@ -75,15 +75,6 @@ const Footer = () => {
             >
               <i className="bi bi-envelope"></i>
             </motion.a>
-            <motion.a
-              href="https://leetcode.com/u/1fk8b3XLvR/"
-              target="_blank"
-              rel="noopener noreferrer"
-              whileHover={{ y: -5 }}
-              transition={{ type: "spring", stiffness: 400, damping: 10 }}
-            >
-              <i className="bi bi-code-square"></i>
-            </motion.a>
           </div>
         </motion.div>
 

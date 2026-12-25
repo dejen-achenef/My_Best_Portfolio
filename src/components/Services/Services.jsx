@@ -15,45 +15,64 @@ const Services = () => {
   const services = [
     {
       icon: <FiCode />,
-      title: "Web Development",
-      tech: ["React", "Next.js", "Node.js", "Prisma"],
+      title: "Web & Backend Development",
+      tech: [
+        "React",
+        "Next.js",
+        "Node.js",
+        "NestJS",
+        "Express",
+        "Go",
+        "Django",
+        "FastAPI",
+        "TypeScript",
+        "Prisma",
+      ],
       description:
-        "Beautiful, responsive web applications with modern frameworks and best practices",
+        "Beautiful, responsive web apps with robust, scalable backends and clean APIs.",
     },
     {
       icon: <FiSmartphone />,
       title: "Mobile Application Development",
-      tech: ["Flutter", "Supabase", "Firebase"],
+      tech: ["Flutter", "React Native", "Dart", "Firebase", "Supabase"],
       description:
-        "Cross-platform mobile applications with modern frameworks and backend services",
+        "Cross-platform mobile apps with native performance and solid backend services.",
     },
     {
       icon: <FiCpu />,
       title: "System Architecture",
-      tech: ["Microservices", "CI/CD"],
+      tech: [
+        "Microservices",
+        "Event-Driven",
+        "Monolith",
+        "REST",
+        "GraphQL",
+        "WebSockets",
+        "Rust",
+      ],
       description:
-        "Scalable and maintainable system designs for growing applications",
+        "Scalable, maintainable system designs built to grow with your product.",
     },
     {
       icon: <FiDatabase />,
       title: "Database Design",
-      tech: ["PostgreSQL", "MySql", "MongoDB"],
+      tech: ["PostgreSQL", "MySQL", "MongoDB", "Redis"],
       description:
-        "Optimized database structures for performance and reliability",
+        "Optimized database structures and caching for performance and reliability.",
     },
     {
       icon: <FiServer />,
-      title: "Cloud Solutions",
-      tech: ["AWS", "Docker"],
+      title: "Cloud & Automation",
+      tech: ["AWS", "Docker", "GCP", "CI/CD", "n8n"],
       description:
-        "Cloud-native applications with seamless deployment and scaling",
+        "Cloud-native deployments, containerization, and workflow automation.",
     },
     {
       icon: <FiShield />,
-      title: "Software Maintenance & Security Solutions",
-      tech: ["Bug Fixes", "Optimization", "Encryption", "OAuth"],
+      title: "Maintenance & Security",
+      tech: ["JWT", "OAuth", "Encryption", "Testing", "Optimization"],
       description:
-        "Ongoing support, improvements, and robust security measures to protect your data and users",
+        "Ongoing support, performance tuning, and robust security for your data and users.",
     },
   ];
 

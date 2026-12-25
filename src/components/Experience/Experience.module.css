@@ -1,15 +1,15 @@
 /* ====== VARIABLES ====== */
 :root {
-  --dark-color: #0a0e27;
-  --accent-color: #00d4ff;
-  --accent-light: #34e0ff;
-  --accent-secondary: #6366f1;
+  --dark-color: var(--bg-primary);
+  --accent-color: #4f7fff;
+  --accent-light: #7aa0ff;
+  --accent-secondary: #e8b94a;
   --text-light: rgba(255, 255, 255, 0.98);
   --text-muted: rgba(255, 255, 255, 0.7);
-  --glass-bg: rgba(0, 212, 255, 0.08);
-  --glass-border: rgba(0, 212, 255, 0.25);
-  --card-bg: rgba(21, 27, 46, 0.6);
-  --cosmic-accent: #00d4ff;
+  --glass-bg: rgba(79, 127, 255, 0.08);
+  --glass-border: rgba(79, 127, 255, 0.25);
+  --card-bg: color-mix(in srgb, var(--bg-tertiary) 60%, transparent);
+  --cosmic-accent: #4f7fff;
 }
 
 /* ====== BASE STYLES ====== */
@@ -18,10 +18,10 @@
   position: relative;
   background: linear-gradient(
     145deg,
-    #0a0e27 0%,
-    #0f1629 30%,
-    #151b2e 60%,
-    #0a0e27 100%
+    var(--bg-primary) 0%,
+    var(--bg-secondary) 30%,
+    var(--bg-tertiary) 60%,
+    var(--bg-primary) 100%
   );
   overflow: hidden;
   margin-top: 4rem; /* Spacing from categories section */
@@ -110,7 +110,7 @@
   transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.1);
   box-shadow: 
     0 8px 32px rgba(0, 0, 0, 0.3),
-    0 0 0 1px rgba(0, 212, 255, 0.1) inset;
+    0 0 0 1px rgba(79, 127, 255, 0.1) inset;
   display: flex;
   flex-direction: column;
   height: 100%;
@@ -126,7 +126,7 @@
   height: 100%;
   background: radial-gradient(
     circle at top right,
-    rgba(0, 212, 255, 0.1) 0%,
+    rgba(79, 127, 255, 0.1) 0%,
     transparent 70%
   );
   opacity: 0;
@@ -135,12 +135,12 @@
 }
 
 .experienceCard:hover {
-  border-color: rgba(0, 212, 255, 0.5);
+  border-color: rgba(79, 127, 255, 0.5);
   box-shadow: 
-    0 12px 48px rgba(0, 212, 255, 0.2),
-    0 0 0 1px rgba(0, 212, 255, 0.2) inset,
-    0 0 30px rgba(0, 212, 255, 0.1);
-  background: rgba(21, 27, 46, 0.8);
+    0 12px 48px rgba(79, 127, 255, 0.2),
+    0 0 0 1px rgba(79, 127, 255, 0.2) inset,
+    0 0 30px rgba(79, 127, 255, 0.1);
+  background: color-mix(in srgb, var(--bg-tertiary) 80%, transparent);
 }
 
 .experienceCard:hover::before {
@@ -174,8 +174,8 @@
   position: relative;
   z-index: 3;
   box-shadow: 
-    0 0 15px rgba(0, 212, 255, 0.6),
-    0 0 30px rgba(0, 212, 255, 0.3),
+    0 0 15px rgba(79, 127, 255, 0.6),
+    0 0 30px rgba(79, 127, 255, 0.3),
     inset 0 0 8px rgba(255, 255, 255, 0.2);
   animation: cardPulse 2s ease-in-out infinite;
 }
@@ -190,8 +190,8 @@
   border-radius: 50%;
   background: radial-gradient(
     circle,
-    rgba(0, 212, 255, 0.4) 0%,
-    rgba(0, 212, 255, 0.1) 50%,
+    rgba(79, 127, 255, 0.4) 0%,
+    rgba(79, 127, 255, 0.1) 50%,
     transparent 100%
   );
   z-index: 1;
@@ -202,15 +202,15 @@
   0%, 100% {
     transform: scale(1);
     box-shadow: 
-      0 0 15px rgba(0, 212, 255, 0.6),
-      0 0 30px rgba(0, 212, 255, 0.3),
+      0 0 15px rgba(79, 127, 255, 0.6),
+      0 0 30px rgba(79, 127, 255, 0.3),
       inset 0 0 8px rgba(255, 255, 255, 0.2);
   }
   50% {
     transform: scale(1.1);
     box-shadow: 
-      0 0 25px rgba(0, 212, 255, 0.8),
-      0 0 50px rgba(0, 212, 255, 0.4),
+      0 0 25px rgba(79, 127, 255, 0.8),
+      0 0 50px rgba(79, 127, 255, 0.4),
       inset 0 0 12px rgba(255, 255, 255, 0.3);
   }
 }
@@ -233,10 +233,10 @@
   background: linear-gradient(
     180deg,
     var(--accent-color) 0%,
-    rgba(0, 212, 255, 0.3) 50%,
+    rgba(79, 127, 255, 0.3) 50%,
     transparent 100%
   );
-  box-shadow: 0 0 8px rgba(0, 212, 255, 0.4);
+  box-shadow: 0 0 8px rgba(79, 127, 255, 0.4);
   z-index: 1;
 }
 
@@ -249,21 +249,48 @@
   flex: 1;
 }
 
-.cardDate {
-  color: var(--accent-light);
-  font-size: 0.9rem;
-  font-weight: 600;
-  letter-spacing: 0.05em;
+.cardMeta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
   margin-bottom: 0.75rem;
+}
+
+.cardDate {
+  display: inline-block;
+  color: var(--accent-primary);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
   text-transform: uppercase;
+  padding: 0.25rem 0.7rem;
+  border: 1px solid var(--surface-border);
+  border-radius: var(--radius-full);
+  background: color-mix(in srgb, var(--accent-primary) 10%, transparent);
+}
+
+.cardLocation {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+.cardLocation::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--secondary-color);
 }
 
 .cardCompany {
-  color: var(--text-light);
   font-size: 1.5rem;
   font-weight: 700;
-  margin-bottom: 0.5rem;
-  background: linear-gradient(90deg, var(--text-light), var(--accent-light));
+  margin-bottom: 0.35rem;
+  background: var(--gradient-gold);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -308,11 +335,11 @@
   gap: 0.6rem;
   margin-top: auto;
   padding-top: 1.25rem;
-  border-top: 1px solid rgba(0, 212, 255, 0.2);
+  border-top: 1px solid rgba(79, 127, 255, 0.2);
 }
 
 .techTag {
-  background: rgba(0, 212, 255, 0.1);
+  background: rgba(79, 127, 255, 0.1);
   color: var(--accent-light);
   padding: 0.45rem 0.9rem;
   border-radius: 2rem;
@@ -324,11 +351,62 @@
 }
 
 .techTag:hover {
-  background: rgba(0, 212, 255, 0.2);
+  background: rgba(79, 127, 255, 0.2);
   color: white;
   border-color: var(--accent-color);
   transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(0, 212, 255, 0.3);
+  box-shadow: 0 4px 12px rgba(79, 127, 255, 0.3);
+}
+
+.cardLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-top: 1rem;
+}
+
+.cardLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.55rem 1rem;
+  border-radius: var(--radius-full);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  text-decoration: none;
+  border: 1px solid var(--surface-border);
+  background: color-mix(in srgb, var(--accent-primary) 10%, transparent);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.cardLink:hover {
+  color: var(--text-primary);
+  text-decoration: none;
+  transform: translateY(-2px);
+  background: color-mix(in srgb, var(--accent-primary) 18%, transparent);
+  box-shadow: var(--glow-primary);
+}
+
+.cardLinkIcon {
+  display: inline-flex;
+  color: var(--accent-primary);
+  font-size: 0.85rem;
+}
+
+/* Google Play variant — gold-forward call to action */
+.cardLinkPlay {
+  color: #1a1203;
+  background: var(--gradient-gold);
+  border-color: transparent;
+  box-shadow: var(--shadow-sm);
+}
+.cardLinkPlay:hover {
+  color: #1a1203;
+  box-shadow: var(--shadow-md), var(--glow-primary);
+}
+.cardLinkPlay .cardLinkIcon {
+  color: #1a1203;
 }
 
 /* ====== RESPONSIVE DESIGN ====== */

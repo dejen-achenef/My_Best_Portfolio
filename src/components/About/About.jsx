@@ -9,7 +9,6 @@ import {
 import { motion, useAnimation } from "framer-motion";
 import Particles from "react-tsparticles";
 import { loadFull } from "tsparticles";
-import profileImage from "../../assets/img//portfolio/gechPhoto.jpg";
 import "./About.css";
 
 const About = () => {
@@ -175,9 +174,9 @@ const About = () => {
               },
             },
             particles: {
-              color: { value: "#6c63ff" },
+              color: { value: "#e8b94a" },
               links: {
-                color: "#6c63ff",
+                color: "#e8b94a",
                 distance: 150,
                 enable: true,
                 opacity: 0.3,
@@ -212,37 +211,14 @@ const About = () => {
             Professional Profile
           </motion.h4>
           <motion.h2 className="about-title" variants={itemVariants}>
-            <span className="gradient-text">About</span> Me
+            <span className="gradient-text">About</span>
           </motion.h2>
         </motion.div>
 
         <div className="about-grid">
-          {/* Image Column */}
+          {/* Intro / Narrative Column */}
           <motion.div
-            className="about-image-column"
-            initial="hidden"
-            animate={controls}
-            variants={itemVariants}
-          >
-            <motion.div
-              className="about-profile-inner"
-              whileHover={{ scale: 1.02 }}
-            >
-              <motion.img
-                src={profileImage}
-                alt="Dejen Achenef"
-                className="about-profile-img"
-                variants={imageVariants}
-              />
-              <div className="about-profile-glow"></div>
-              <div className="about-profile-border"></div>
-              <div className="about-profile-dots"></div>
-            </motion.div>
-          </motion.div>
-
-          {/* Content Column */}
-          <motion.div
-            className="about-content-column"
+            className="about-intro"
             initial="hidden"
             animate={controls}
             variants={itemVariants}
@@ -252,12 +228,58 @@ const About = () => {
             </h3>
 
             <p className="about-description">
-              Crafting digital solutions with precision and innovation. With
-              <span className="highlight"> 3+ years</span> experience delivering
-              <span className="highlight"> 15+ projects</span> across
-              cutting-edge technologies.
+              A disciplined, detail-oriented engineer building scalable web and
+              mobile products end to end. I&apos;ve shipped
+              <span className="highlight"> 15+ production mobile apps</span> to
+              the Play Store (several also on the App Store) and
+              <span className="highlight"> 15+ production systems</span> serving
+              users
+              across healthcare, logistics, education, fintech, and e-commerce.
+            </p>
+            <p className="about-description">
+              My toolkit spans NestJS, Express, FastAPI, Django, Go, and Rust on
+              the backend; React, Next.js, and Tailwind on the web; and Flutter
+              and React Native on mobile — backed by PostgreSQL, Redis, MongoDB,
+              Supabase, and Firebase. I&apos;ve also mastered
+              <span className="highlight"> ERPNext</span>, customizing it for
+              import/export and manufacturing businesses.
             </p>
 
+            <div className="about-stats-grid">
+              {[
+                { value: "200K+", label: "App Downloads" },
+                { value: "150K+", label: "Users Reached" },
+                { value: "15+", label: "Live Systems" },
+                { value: "4+", label: "Years Experience" },
+              ].map((stat, index) => (
+                <motion.div
+                  key={index}
+                  className="about-stat-card"
+                  initial="hidden"
+                  animate={controls}
+                  variants={itemVariants}
+                  transition={{ delay: 0.1 }}
+                  whileHover={{ y: -2 }}
+                >
+                  <div className="about-stat-number" data-count={stat.value}>
+                    {stat.value}
+                  </div>
+                  <div className="about-stat-label">{stat.label}</div>
+                  <div className="about-stat-bar">
+                    <div className="about-stat-progress"></div>
+                  </div>
+                </motion.div>
+              ))}
+            </div>
+          </motion.div>
+
+          {/* Info & Stats Panel (replaces the old profile photo) */}
+          <motion.div
+            className="about-panel"
+            initial="hidden"
+            animate={controls}
+            variants={itemVariants}
+          >
             <div className="about-info-grid">
               {[
                 { icon: <FaUser />, title: "Name", value: "Dejen Achenef" },
@@ -295,32 +317,6 @@ const About = () => {
               ))}
             </div>
 
-            <div className="about-stats-grid">
-              {[
-                { value: "15+", label: "Projects" },
-                { value: "200+", label: "Problem Solved" },
-                { value: "3+", label: "Experience" },
-              ].map((stat, index) => (
-                <motion.div
-                  key={index}
-                  className="about-stat-card"
-                  initial="hidden"
-                  animate={controls}
-                  variants={itemVariants}
-                  transition={{ delay: 0.1 }}
-                  whileHover={{ y: -2 }}
-                >
-                  <div className="about-stat-number" data-count={stat.value}>
-                    {stat.value}
-                  </div>
-                  <div className="about-stat-label">{stat.label}</div>
-                  <div className="about-stat-bar">
-                    <div className="about-stat-progress"></div>
-                  </div>
-                </motion.div>
-              ))}
-            </div>
-
             <motion.button
               onClick={handleDownloadCV}
               className="about-cta"
@@ -329,7 +325,7 @@ const About = () => {
               transition={{ delay: 0.5 }}
               whileHover={{
                 scale: 1.05,
-                boxShadow: "0 10px 25px rgba(108, 99, 255, 0.5)",
+                boxShadow: "0 10px 25px rgba(232, 185, 74, 0.5)",
               }}
               whileTap={{ scale: 0.95 }}
             >

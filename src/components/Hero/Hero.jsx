@@ -1,12 +1,25 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import { useInView } from "react-intersection-observer";
-import NET from "vanta/dist/vanta.net.min";
-import * as THREE from "three";
 import "./Hero.css";
 
+// Companies & clients worked with — drifting across the hero background.
+const COMPANIES = [
+  "FutureX",
+  "YT Technologies",
+  "Trust Technology",
+  "Orizen Technology",
+  "Habeshacode",
+  "School of Ruhama",
+  "Grand General Hospital",
+];
+
+// Build a few rows, each rotated so the names don't line up vertically.
+const MARQUEE_ROWS = [0, 2, 4, 1, 3].map((offset) => [
+  ...COMPANIES.slice(offset),
+  ...COMPANIES.slice(0, offset),
+]);
+
 const Hero = () => {
-  const [vantaEffect, setVantaEffect] = useState(null);
-  const vantaRef = useRef(null);
   const [typingText, setTypingText] = useState("");
   const [currentItemIndex, setCurrentItemIndex] = useState(0);
   const [isDeleting, setIsDeleting] = useState(false);
@@ -19,38 +32,12 @@ const Hero = () => {
 
   const items = [
     "Software Engineer",
-    "Web Architect",
-    "Digital Craftsman",
-    "Solution Engineer",
-    "Cloud Specialist",
-    "Tech Innovator",
+    "Full-Stack Developer",
+    "Mobile App Engineer",
+    "Backend Architect",
+    "SaaS Builder",
+    "AI Product Engineer",
   ];
-
-  useEffect(() => {
-    if (!vantaEffect && vantaRef.current) {
-      setVantaEffect(
-        NET({
-          el: vantaRef.current,
-          THREE: THREE,
-          mouseControls: true,
-          touchControls: true,
-          gyroControls: true,
-          minHeight: 200.0,
-          minWidth: 200.0,
-          scale: 1.5,
-          scaleMobile: 1.0,
-          color: 0x7c413ff,
-          backgroundColor: 0x07e13,
-          points: 19.0,
-          maxDistance: 22.0,
-          spacing: 17.0,
-        })
-      );
-    }
-    return () => {
-      if (vantaEffect) vantaEffect.destroy();
-    };
-  }, [vantaEffect]);
 
   useEffect(() => {
     const typeWriter = () => {
@@ -80,8 +67,27 @@ const Hero = () => {
 
   return (
     <section id="hero" className="hero">
-      <div ref={vantaRef} className="vanta-background"></div>
+      {/* Company-name marquee background */}
+      <div className="hero-marquee" aria-hidden="true">
+        {MARQUEE_ROWS.map((row, i) => (
+          <div
+            key={i}
+            className={`hm-row ${i % 2 ? "hm-row--reverse" : ""}`}
+            style={{ "--hm-duration": `${48 + i * 7}s` }}
+          >
+            <div className="hm-track">
+              {[...row, ...row].map((name, j) => (
+                <span className="hm-name" key={j}>
+                  {name}
+                </span>
+              ))}
+            </div>
+          </div>
+        ))}
+      </div>
+
       <div className="hero-overlay"></div>
+
       <div className="hero-container">
         <div className="hero-content">
           <div className="hero-text">
@@ -147,10 +153,7 @@ const Hero = () => {
           </div>
         </div>
         <div ref={scrollRef} className="hero-scroll-indicator">
-          <div
-            className={`scroll-arrow ${scrollInView ? "animate" : ""}`}
-          ></div>
-          {/* <div className="scroll-hint">Scroll Down</div> */}
+          <div className={`scroll-arrow ${scrollInView ? "animate" : ""}`}></div>
         </div>
       </div>
     </section>

@@ -1,4 +1,6 @@
 /* ===== HERO SECTION ===== */
+/* The hero stays a dramatic blue-black band in BOTH themes, so the
+   light hero text always reads and the company names stay legible. */
 .hero {
   position: relative;
   height: 100vh;
@@ -8,27 +10,91 @@
   display: flex;
   align-items: center;
   justify-content: center;
+  background: linear-gradient(145deg, #0a1328 0%, #122247 55%, #0b1530 100%);
 }
 
-.vanta-background {
+/* ---- Company-name marquee ---- */
+.hero-marquee {
   position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
+  inset: 0;
   z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: clamp(0.4rem, 2.2vh, 1.8rem);
+  pointer-events: none;
+  -webkit-mask-image: linear-gradient(
+    90deg,
+    transparent,
+    #000 10%,
+    #000 90%,
+    transparent
+  );
+  mask-image: linear-gradient(
+    90deg,
+    transparent,
+    #000 10%,
+    #000 90%,
+    transparent
+  );
 }
 
+.hm-row {
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.hm-track {
+  display: inline-flex;
+  gap: 3.5rem;
+  padding-right: 3.5rem;
+  will-change: transform;
+  animation: hm-scroll var(--hm-duration, 50s) linear infinite;
+}
+.hm-row--reverse .hm-track {
+  animation-direction: reverse;
+}
+
+.hm-name {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(1.8rem, 5.5vw, 4.6rem);
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(232, 185, 74, 0.32);
+  opacity: 0.7;
+  user-select: none;
+}
+/* Every other name gets a faint filled gold for rhythm */
+.hm-name:nth-child(3n) {
+  -webkit-text-stroke: 0;
+  color: rgba(232, 185, 74, 0.12);
+}
+
+@keyframes hm-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hm-track {
+    animation: none;
+  }
+}
+
+/* Vignette so the central headline stays crisp over the names */
 .hero-overlay {
   position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
+  inset: 0;
   background: radial-gradient(
     ellipse at center,
-    rgba(10, 14, 39, 0.7) 0%,
-    rgba(10, 14, 39, 0.95) 100%
+    rgba(10, 19, 40, 0.62) 0%,
+    rgba(10, 19, 40, 0.82) 100%
   );
   z-index: 2;
 }
@@ -58,7 +124,7 @@
 
 .hero-subtitle {
   font-size: 1.25rem;
-  color: #6c63ff;
+  color: #e8b94a;
   letter-spacing: 0.2em;
   text-transform: uppercase;
   margin-bottom: 1rem;
@@ -73,14 +139,14 @@
 }
 
 .title-gradient {
-  background: linear-gradient(65deg, #6c63ff, #0dbca5);
+  background: linear-gradient(65deg, #e8b94a, #f4d479);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 .title-secondary {
-  color: #f8fafc;
+  color: #f5f7fb;
 }
 
 .typewriter-wrapper {
@@ -95,27 +161,27 @@
 
 .typed {
   font-size: clamp(1.75rem, 4vw, 1.75rem);
-  color: #e2e8f0;
+  color: #c4cde0;
   font-weight: 500;
 }
 
 .typewriter-cursor {
   font-size: clamp(1.25rem, 4vw, 1.75rem);
-  color: #6c63ff;
+  color: #e8b94a;
   animation: blink 1s infinite;
   margin-left: 0.25rem;
 }
 
 .hero-description {
   font-size: clamp(1rem, 3vw, 1.25rem);
-  color: #e2e8f0;
+  color: #c4cde0;
   line-height: 1.6;
   max-width: 600px;
   margin: 0 auto;
 }
 
 .highlight {
-  color: #8a84ff;
+  color: #f4d479;
   font-weight: 400;
   position: relative;
 }
@@ -127,7 +193,7 @@
   left: 0;
   width: 100%;
   height: 3px;
-  background: rgba(108, 99, 255, 0.3);
+  background: rgba(232, 185, 74, 0.3);
   z-index: -1;
   border-radius: 1px;
 }
@@ -156,26 +222,26 @@
 }
 
 .btn-primary {
-  background: linear-gradient(45deg, #27607b, #6c63ff) !important;
+  background: linear-gradient(45deg, #2b5fe0, #e8b94a) !important;
   color: white;
-  /* box-shadow: 0 4px 15px rgba(108, 99, 255, 0.3); */
+  /* box-shadow: 0 4px 15px rgba(232, 185, 74, 0.3); */
 }
 
 .btn-primary:hover {
   transform: translateY(-2px);
   box-shadow: 0 6px 20px rgba(40, 39, 41, 0.4) !important;
-  background: linear-gradient(45deg, #6c63ff, #15a0a0) !important;
+  background: linear-gradient(45deg, #e8b94a, #c69329) !important;
   color: white !important;
 }
 
 .btn-outline {
-  border: 2px solid #6c63ff;
-  color: #6c63ff;
+  border: 2px solid #e8b94a;
+  color: #e8b94a;
   background: transparent;
 }
 
 .btn-outline:hover {
-  background: rgba(108, 99, 255, 0.1);
+  background: rgba(232, 185, 74, 0.1);
   transform: translateY(-2px);
 }
 
@@ -196,7 +262,7 @@
 }
 
 .scroll-hint {
-  color: #e2e8f0;
+  color: #c4cde0;
   font-size: 0.55rem;
   margin-bottom: 0.5rem;
   letter-spacing: 0.1em;
@@ -208,7 +274,7 @@
 .scroll-arrow {
   width: 30px;
   height: 50px;
-  border: 2px solid #6c63ff;
+  border: 2px solid #e8b94a;
   border-radius: 25px;
   position: relative;
   margin-right: 13px;
@@ -225,7 +291,7 @@
   left: 50%;
   width: 6px;
   height: 6px;
-  background: #6c63ff;
+  background: #e8b94a;
   border-radius: 50%;
   transform: translateX(-50%);
   animation: scroll 2s infinite;

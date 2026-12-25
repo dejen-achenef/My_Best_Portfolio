@@ -1,13 +1,16 @@
 import React from "react";
 import { motion } from "framer-motion";
+import { FaExternalLinkAlt, FaGooglePlay } from "react-icons/fa";
 import styles from "./Experience.module.css";
 
 const ExperienceCard = ({
   date,
   company,
   role,
+  location,
   achievements,
   techStack = [],
+  links = [],
   index = 0,
 }) => {
   return (
@@ -30,10 +33,13 @@ const ExperienceCard = ({
 
       {/* Card Content */}
       <div className={styles.cardContent}>
-        <div className={styles.cardDate}>{date}</div>
+        <div className={styles.cardMeta}>
+          <span className={styles.cardDate}>{date}</span>
+          {location && <span className={styles.cardLocation}>{location}</span>}
+        </div>
         <h3 className={styles.cardCompany}>{company}</h3>
         <h4 className={styles.cardRole}>{role}</h4>
-        
+
         <ul className={styles.cardAchievements}>
           {achievements.map((achievement, idx) => (
             <li key={idx}>{achievement}</li>
@@ -46,6 +52,27 @@ const ExperienceCard = ({
               <span key={idx} className={styles.techTag}>
                 {tech}
               </span>
+            ))}
+          </div>
+        )}
+
+        {links.length > 0 && (
+          <div className={styles.cardLinks}>
+            {links.map((link, idx) => (
+              <a
+                key={idx}
+                href={link.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={`${styles.cardLink} ${
+                  link.type === "play" ? styles.cardLinkPlay : ""
+                }`}
+              >
+                <span className={styles.cardLinkIcon}>
+                  {link.type === "play" ? <FaGooglePlay /> : <FaExternalLinkAlt />}
+                </span>
+                {link.label}
+              </a>
             ))}
           </div>
         )}

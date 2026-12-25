@@ -1,15 +1,15 @@
 /* ====== VARIABLES ====== */
 :root {
   --cosmic-primary: #1a103d;
-  --cosmic-secondary: #6c63ff;
+  --cosmic-secondary: #e8b94a;
   --cosmic-accent: #00e0ff;
   --cosmic-dark: #0a061f;
   --cosmic-light: #f8f9ff;
   --cosmic-text: #e2e4ff;
   --cosmic-muted: #8a8dff;
   --glass-bg: rgba(255, 255, 255, 0.05);
-  --glass-border: rgba(108, 99, 255, 0.15);
-  --highlight-color: rgba(108, 99, 255, 0.4);
+  --glass-border: rgba(232, 185, 74, 0.15);
+  --highlight-color: rgba(232, 185, 74, 0.4);
 }
 
 /* ====== BASE STYLES ====== */
@@ -143,7 +143,7 @@
 .platform-header {
   padding: 2.5rem 2rem;
   background: linear-gradient(135deg, 
-    rgba(108, 99, 255, 0.15) 0%, 
+    rgba(232, 185, 74, 0.15) 0%, 
     rgba(0, 224, 255, 0.05) 100%);
   position: relative;
   overflow: hidden;
@@ -239,7 +239,7 @@
   background: linear-gradient(90deg, 
     var(--cosmic-secondary) 0%, 
     var(--cosmic-accent) 100%);
-  box-shadow: 0 0 10px rgba(108, 99, 255, 0.5);
+  box-shadow: 0 0 10px rgba(232, 185, 74, 0.5);
 }
 
 .progress-text {
@@ -260,12 +260,12 @@
 }
 
 .stat-item {
-  background: rgba(108, 99, 255, 0.08);
+  background: rgba(232, 185, 74, 0.08);
   padding: 1.25rem 1rem;
   border-radius: 0.75rem;
   text-align: center;
   backdrop-filter: blur(5px);
-  border: 1px solid rgba(108, 99, 255, 0.1);
+  border: 1px solid rgba(232, 185, 74, 0.1);
   transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
@@ -294,13 +294,13 @@
 }
 
 .badge {
-  background: rgba(108, 99, 255, 0.1);
+  background: rgba(232, 185, 74, 0.1);
   color: var(--cosmic-text);
   padding: 0.25rem 0.75rem;
   border-radius: 100px;
   font-size: 0.75rem;
   font-weight: 500;
-  border: 1px solid rgba(108, 99, 255, 0.2);
+  border: 1px solid rgba(232, 185, 74, 0.2);
   transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
@@ -322,7 +322,7 @@
   font-size: 0.9rem;
   text-decoration: none;
   transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
-  box-shadow: 0 4px 15px rgba(108, 99, 255, 0.3);
+  box-shadow: 0 4px 15px rgba(232, 185, 74, 0.3);
   position: relative;
   overflow: hidden;
   z-index: 1;
@@ -358,7 +358,7 @@
 .platform-card:hover {
   transform: translateY(-5px);
   box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3),
-              0 0 30px rgba(108, 99, 255, 0.2);
+              0 0 30px rgba(232, 185, 74, 0.2);
 }
 
 .platform-card:hover .platform-logo {
@@ -372,7 +372,7 @@
 
 .stat-item:hover {
   transform: translateY(-3px);
-  background: rgba(108, 99, 255, 0.15);
+  background: rgba(232, 185, 74, 0.15);
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
 }
 
@@ -380,12 +380,12 @@
   background: var(--cosmic-secondary);
   color: white;
   transform: translateY(-2px);
-  box-shadow: 0 3px 10px rgba(108, 99, 255, 0.3);
+  box-shadow: 0 3px 10px rgba(232, 185, 74, 0.3);
 }
 
 .platform-button:hover {
   transform: translateY(-2px);
-  box-shadow: 0 8px 25px rgba(108, 99, 255, 0.4);
+  box-shadow: 0 8px 25px rgba(232, 185, 74, 0.4);
   color: black;
 }
 

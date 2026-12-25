@@ -1,12 +1,12 @@
-/* ====== VARIABLES ====== */
-:root {
-  --dark-color: #0a0e27;
-  --accent-color: #00d4ff;
-  --accent-light: #34e0ff;
-  --text-light: rgba(255, 255, 255, 0.98);
-  --glass-bg: rgba(0, 212, 255, 0.08);
-  --glass-border: rgba(0, 212, 255, 0.25);
-  --card-bg: rgba(21, 27, 46, 0.6);
+/* ====== VARIABLES (scoped to the section so they don't leak globally) ====== */
+.servicesSection {
+  --dark-color: var(--bg-primary);
+  --accent-color: #4f7fff;
+  --accent-light: #7aa0ff;
+  --text-light: var(--text-primary);
+  --glass-bg: color-mix(in srgb, var(--blue-accent) 8%, transparent);
+  --glass-border: color-mix(in srgb, var(--blue-accent) 25%, transparent);
+  --card-bg: color-mix(in srgb, var(--bg-tertiary) 60%, transparent);
 }
 
 /* ====== BASE STYLES ====== */
@@ -16,10 +16,10 @@
   position: relative;
   background: linear-gradient(
     145deg,
-    #0a0e27 0%,
-    #0f1629 30%,
-    #151b2e 60%,
-    #0a0e27 100%
+    var(--bg-primary) 0%,
+    var(--bg-secondary) 30%,
+    var(--bg-tertiary) 60%,
+    var(--bg-primary) 100%
   );
   overflow: hidden;
 }
@@ -64,7 +64,7 @@
 }
 
 .serviceSubtext {
-  color: rgba(255, 255, 255, 0.7);
+  color: var(--text-secondary);
   max-width: 600px;
   margin: 0 auto;
   font-size: 1.1rem;
@@ -112,8 +112,9 @@
 }
 
 .serviceCard:hover {
-  background: rgba(15, 23, 42, 0.9);
-  border-color: rgba(74, 144, 226, 0.3);
+  background: color-mix(in srgb, var(--bg-tertiary) 92%, transparent);
+  border-color: var(--accent-primary);
+  box-shadow: var(--shadow-lg), var(--glow-primary);
 }
 
 .cardContent {
@@ -172,7 +173,7 @@
 }
 
 .serviceDescription {
-  color: rgba(255, 255, 255, 0.7);
+  color: var(--text-secondary);
   text-align: center;
   margin-bottom: 2rem;
   font-size: 1rem;

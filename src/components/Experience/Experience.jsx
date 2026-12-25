@@ -6,90 +6,96 @@ import styles from "./Experience.module.css";
 const Experience = () => {
   const experiences = [
     {
-      date: "06/2024 – Present",
+      date: "02/2023 – Present",
       company: "Freelance",
-      role: "Freelance Software Developer",
+      role: "Freelance Software Engineer",
+      location: "Remote",
       achievements: [
-        "Designing, developing, and delivering high-quality software solutions for a variety of clients, focusing on performance, scalability, and maintainable architecture",
-        "Translating business requirements into effective technical implementations, building robust backend systems, optimized APIs and databases, and modern front-end interfaces",
-        "Ensuring code quality through best practices, testing, and reviews, while introducing automation and process improvements to accelerate delivery and reliability",
-        "Combining hands-on development with strategic planning to help clients achieve their goals through tailored, user-focused software products",
+        "Design, develop, and deliver high-quality software for a variety of clients, focusing on performance, scalability, and maintainable architecture — translating business requirements into robust backends, optimized APIs and databases, and modern front-end interfaces.",
+        "School of Ruhama (ruhamaschool.com): built a full school-management system with NestJS, React, PostgreSQL, and Redis, plus a Flutter mobile app and four dedicated portals for teachers, students, parents, and staff.",
+        "Grand General Hospital: built a large hospital-management system with an AI layer that analyzes lab and radiology results, summarizes them, and assists within each module — taking actions automatically when needed.",
+        "Ensure code quality through testing, reviews, and automation, combining hands-on development with strategic planning to help clients hit their goals.",
       ],
-      techStack: ["React", "Next.js", "Node.js", "TypeScript", "Flutter", "Dart", "Firebase", "PostgreSQL", "MongoDB"],
-    },
-   
-    {
-      date: "10/2025 – 11/2025",
-      company: "Mani",
-      role: "Automation Developer",
-      achievements: [
-        "Built and maintained automated tools, scripts, and pipelines that streamline engineering workflows, reduce manual effort, and improve overall operational efficiency",
-        "Supported reliable deployments by developing CI/CD pipelines, automated tests, and monitoring systems",
-        "Optimized cloud resources such as GCP for performance and cost-effectiveness",
-        "Worked closely with cross-functional teams to identify automation opportunities, implement scalable solutions, troubleshoot system issues, and document processes",
-      ],
-      techStack: ["GCP", "CI/CD", "Automation", "Python"],
+      techStack: ["NestJS", "React", "Flutter", "Go", "PostgreSQL", "Redis", "AI"],
     },
     {
-      date: "07/2025 – 09/2025",
-      company: "Remote Client",
-      role: "Backend Engineer",
+      date: "11/2024 – 11/2026",
+      company: "YT Technologies Plc",
+      role: "Full Stack Software Engineer",
+      location: "Remote",
       achievements: [
-        "Worked as a Backend Engineer on a complex e-commerce website, designing and implementing robust, scalable, and secure backend systems",
-        "Developed RESTful and GraphQL APIs, managed relational and NoSQL databases, and integrated front-end interfaces, payment gateways, and third-party services",
-        "Optimized system performance, implemented authentication and authorization, and maintained high standards of code quality, testing, and security",
-        "Used cloud deployment, CI/CD pipelines, and scalable architecture to deliver a reliable solution that supported high traffic, seamless transactions, and excellent user experience",
+        "Built an AI-powered, multi-tenant SaaS Inventory Management System (marketplace: ytgebeya.com) with a Go + React stack, PostgreSQL and Redis, and a Flutter mobile app featuring barcode scanning alongside full web functionality.",
+        "Built an AI-powered Document Management System (ytsened.com) — Go backend, React web, PostgreSQL and Redis, plus a Flutter mobile app for on-device document scanning.",
+        "Built a Hospital Management System with NestJS, React, PostgreSQL, and Redis, integrating HL7 for healthcare data interoperability.",
+        "Built a multi-tenant Logistics Management platform with physical GPS-device integration and AI (Go, React, PostgreSQL, Redis) plus an AI-assisted React Native driver app; and an Insurance Management System (Go + React with a React Native mobile app).",
+        "Built a full ride-hailing and delivery system on an event-driven Go monolith, with Flutter apps for riders and drivers.",
       ],
-      techStack: ["RESTful APIs", "GraphQL", "NoSQL", "CI/CD"],
+      techStack: ["Go", "NestJS", "React", "React Native", "Flutter", "PostgreSQL", "Redis", "AI"],
+      links: [
+        {
+          type: "play",
+          label: "YT Scanner (DMS) on Google Play",
+          url: "https://play.google.com/store/apps/details?id=com.yttechnologies.ytscanner",
+        },
+        { type: "web", label: "ytgebeya.com", url: "https://ytgebeya.com" },
+        { type: "web", label: "ytsened.com", url: "https://ytsened.com" },
+      ],
+    },
+    {
+      date: "08/2025 – 07/2026",
+      company: "Trust Technology Plc",
+      role: "Full Stack Software Engineer",
+      location: "On-site",
+      achievements: [
+        "Co-designed and built Raha, a complete ride-hailing platform — Passenger and Driver mobile apps in Flutter with ride requests, real-time location tracking, trip management, payments, push notifications, ratings, and ride history.",
+        "Co-developed Raha's backend on a two-engineer team using Node.js and Express — scalable REST APIs and core logic for authentication, ride matching and dispatch, trip lifecycle, payments, notifications, and real-time communication.",
+        "Designed and built a Smart LMS with NestJS and n8n workflow automation — a role-based platform for students, teachers, parents, class managers, and school admins, automating Telegram notifications, reminders, and academic updates.",
+      ],
+      techStack: ["Flutter", "Node.js", "Express", "NestJS", "n8n", "PostgreSQL"],
+    },
+    {
+      date: "03/2023 – 05/2026",
+      company: "FutureX Education Consultancy",
+      role: "Full Stack Software Engineer",
+      location: "Remote",
+      achievements: [
+        "Developed and optimized the Flutter mobile app (plus a desktop application) for FutureX — one of Ethiopia's leading education platforms with 200,000+ downloads and 150,000+ monthly active users on Android and iOS — with clean architecture, efficient state management, caching, pagination, and auth that stayed stable under heavy traffic.",
+        "Designed a scalable backend of nine domain-based services using Node.js (Express), FastAPI, and Django — secure REST APIs for auth, users, tutors, courses, content, payments, notifications, analytics, and administration.",
+        "Built a role-based admin dashboard with fine-grained access control for managing students, tutors, content, subscriptions, payments, settings, reports, and analytics.",
+        "Integrated the Flutter app with the multi-service backend via JWT-secured REST APIs, with data synchronization and caching strategies to keep 150,000+ MAU fast and highly available.",
+      ],
+      techStack: ["Flutter", "Node.js", "Express", "FastAPI", "Django", "PostgreSQL", "JWT"],
+      links: [
+        {
+          type: "play",
+          label: "FutureX on Google Play",
+          url: "https://play.google.com/store/apps/details?id=com.inspireethiopia.net.futurexappversion2&hl=en",
+        },
+      ],
     },
     {
       date: "03/2025 – 10/2025",
       company: "Habeshacode Software Company",
-      role: "Software Developer",
+      role: "Full Stack Software Engineer",
+      location: "Addis Ababa, Ethiopia",
       achievements: [
-        "Developed and maintained web and mobile applications with a strong focus on scalable architecture and clean, maintainable code",
-        "Implemented both front-end interfaces and back-end functionality using modern technologies to deliver complete end-to-end solutions",
-        "Collaborated with cross-functional teams to analyze requirements, design system features, and ensure timely delivery of high-quality software products",
-        "Integrated APIs, managed databases, and optimized application performance to enhance usability and reliability",
-        "Participated in code reviews, followed Agile development practices, and adhered to industry standards in version control and documentation",
+        "Built a multi-tenant content management platform — Go microservices for backend APIs, Node.js/Express for content delivery and notifications, and a React dashboard with role-based access for admins, editors, and viewers; PostgreSQL and Redis for storage and caching.",
+        "Built a real-time fleet management and logistics system — high-performance route calculations in Go, Express APIs for mobile integration, and WebSocket live location updates.",
+        "Delivered a React analytics dashboard with interactive maps and real-time delivery tracking, following Agile practices and clean, maintainable architecture.",
       ],
-      techStack: [],
+      techStack: ["Go", "Node.js", "Express", "React", "PostgreSQL", "Redis", "WebSockets"],
     },
     {
-      date: "03/2024 – 09/2025",
+      date: "01/2024 – 02/2025",
       company: "Orizen Technology",
-      role: "Full Stack Developer",
+      role: "Full Stack Software Engineer",
+      location: "Addis Ababa, Ethiopia",
       achievements: [
-        "Built and maintained web and mobile applications, working across front-end and back-end systems to deliver scalable, high-performance solutions",
-        "Developed responsive user interfaces using modern front-end frameworks and implemented robust backend APIs and database solutions",
-        "Collaborated with designers and backend engineers to create seamless experiences for users and optimize business processes",
-        "Integrated third-party services, implemented authentication systems, and optimized application performance for better user experience",
+        "Designed and built a multi-tenant LMS SaaS — Django/DRF backend with tenant-based architecture and role-based access for admins, teachers, and students, plus video progress tracking, examinations, and grading; Celery + Redis for async processing; React frontend; Dockerized deployment.",
+        "Built a real-time trading and analytics platform — FastAPI backend with WebSocket live market updates, automated alerts and report generation, and a Next.js dashboard with real-time charts and data visualization (PostgreSQL, Redis, Celery, Docker).",
+        "Collaborated with designers, backend engineers, and stakeholders to deliver reliable, high-performance applications end to end — from database architecture to deployment workflows.",
       ],
-      techStack: ["React", "Node.js", "Express", "MongoDB", "TypeScript"],
-    },
-    {
-      date: "05/2024 – 02/2025",
-      company: "Efuye Gela Tech Company",
-      role: "Mobile App Developer",
-      achievements: [
-        "Designed, developed, and deployed cross-platform mobile applications using Flutter that connected users, services, and internal systems",
-        "Implemented backend integrations using Firebase for real-time data synchronization, authentication, and cloud storage, while leveraging Supabase for database management",
-        "Built responsive user interfaces ensuring consistent experience across Android and iOS platforms with different device sizes",
-        "Collaborated with designers and backend engineers to integrate RESTful APIs, optimize performance, and deliver high-quality mobile applications",
-      ],
-      techStack: ["Flutter", "Firebase", "Supabase", "Android", "iOS"],
-    },
-    {
-      date: "05/2024 – 06/2024",
-      company: "Remote Client",
-      role: "Frontend Developer",
-      achievements: [
-        "Worked as a Frontend Developer for a remote client, building a responsive and user-friendly fitness website",
-        "Developed interactive interfaces using React, JavaScript, HTML5, and CSS3, ensuring a seamless experience across desktop and mobile devices",
-        "Collaborated closely with the client and backend developers to integrate APIs, track user progress, and implement dynamic features such as workout plans, progress dashboards, and interactive forms",
-        "Focused on clean, maintainable code, performance optimization, and cross-browser compatibility, delivering a visually appealing and highly functional platform",
-      ],
-      techStack: ["React", "JavaScript", "HTML5", "CSS3"],
+      techStack: ["Django", "FastAPI", "Next.js", "React", "PostgreSQL", "Redis", "Celery", "Docker"],
     },
   ];
 
@@ -143,8 +149,10 @@ const Experience = () => {
               date={experience.date}
               company={experience.company}
               role={experience.role}
+              location={experience.location}
               achievements={experience.achievements}
               techStack={experience.techStack}
+              links={experience.links}
               index={index}
             />
           ))}

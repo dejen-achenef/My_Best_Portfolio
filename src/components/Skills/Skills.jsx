@@ -30,6 +30,14 @@ const skillsByCategory = {
       title: "Dart",
       img: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg",
     },
+    {
+      title: "Go",
+      img: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg",
+    },
+    {
+      title: "Rust",
+      img: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg",
+    },
   ],
   "Frontend Development": [
     { title: "React", img: reactimg },
@@ -47,6 +55,7 @@ const skillsByCategory = {
       title: "Flutter",
       img: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg",
     },
+    { title: "React Native", img: reactimg },
     {
       title: "Supabase",
       img: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg",
@@ -54,17 +63,28 @@ const skillsByCategory = {
     { title: "Firebase", img: firebaseimg },
   ],
   "Backend Development": [
+    {
+      title: "NestJS",
+      img: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg",
+    },
     { title: "Express", img: expressimg },
     { title: "Node.js", img: nodeimg },
+    {
+      title: "Go",
+      img: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg",
+    },
+    {
+      title: "FastAPI",
+      img: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg",
+    },
+    {
+      title: "Django",
+      img: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg",
+    },
     {
       title: "Prisma",
       img: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prisma/prisma-original.svg",
     },
-    {
-      title: "Supabase",
-      img: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg",
-    },
-    { title: "Firebase", img: firebaseimg },
   ],
   "DevOps & Cloud": [
     { title: "AWS", img: awsimg },
@@ -83,6 +103,8 @@ const skillsByCategory = {
       title: "GitHub",
       img: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg",
     },
+    { title: "n8n", img: null },
+    { title: "ERPNext", img: null },
     {
       title: "Prisma",
       img: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prisma/prisma-original.svg",
@@ -91,7 +113,6 @@ const skillsByCategory = {
       title: "Supabase",
       img: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg",
     },
-    { title: "Firebase", img: firebaseimg },
   ],
   Methodologies: [
     {
@@ -107,6 +128,10 @@ const skillsByCategory = {
     {
       title: "PostgreSQL",
       img: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg",
+    },
+    {
+      title: "Redis",
+      img: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg",
     },
     { title: "MySQL", img: myseqlimg },
     {

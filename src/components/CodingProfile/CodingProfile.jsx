@@ -176,7 +176,7 @@ const CompetitiveCoding = () => {
               variants={cardVariants}
               whileHover={{
                 y: -10,
-                boxShadow: "0 25px 50px -12px rgba(108, 99, 255, 0.25)",
+                boxShadow: "0 25px 50px -12px rgba(232, 185, 74, 0.25)",
               }}
             >
               <div className="platform-header">
@@ -216,7 +216,7 @@ const CompetitiveCoding = () => {
                       transition={{ delay: 0.5 + statIndex * 0.1 }}
                       whileHover={{
                         y: -5,
-                        background: "rgba(108, 99, 255, 0.2)",
+                        background: "rgba(232, 185, 74, 0.2)",
                       }}
                     >
                       <div className="stat-value">{stat.value}</div>
@@ -253,7 +253,7 @@ const CompetitiveCoding = () => {
                   transition={{ delay: 0.8 }}
                   whileHover={{
                     y: -3,
-                    boxShadow: "0 10px 25px rgba(108, 99, 255, 0.4)",
+                    boxShadow: "0 10px 25px rgba(232, 185, 74, 0.4)",
                   }}
                   whileTap={{ scale: 0.98 }}
                 >

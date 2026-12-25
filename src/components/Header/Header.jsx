@@ -7,6 +7,7 @@ import {
   FaRegFolder,
   FaEnvelope,
 } from "react-icons/fa";
+import ThemeToggle from "../ThemeToggle/ThemeToggle";
 import "./Header.css"; // Make sure to create this CSS file
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -50,6 +51,11 @@ const Header = () => {
             ))}
           </ul>
         </nav>
+
+        {/* Theme toggle */}
+        <div className="c-header__actions">
+          <ThemeToggle />
+        </div>
 
         {/* Mobile toggle */}
         <button

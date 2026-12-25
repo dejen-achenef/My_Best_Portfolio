@@ -106,26 +106,6 @@ const Contact = () => {
                 >
                   <i className="bi bi-linkedin"></i>
                 </motion.a>
-                <motion.a
-                  href="https://leetcode.com/u/1fk8b3XLvR/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  whileHover={{ y: -5 }}
-                  transition={{ type: "spring", stiffness: 400, damping: 10 }}
-                  aria-label="LeetCode"
-                >
-                  <i className="bi bi-code-square"></i>
-                </motion.a>
-                <motion.a
-                  href="https://codeforces.com/profile/dejen-achenef"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  whileHover={{ y: -5 }}
-                  transition={{ type: "spring", stiffness: 400, damping: 10 }}
-                  aria-label="Codeforces"
-                >
-                  <i className="bi bi-trophy-fill"></i>
-                </motion.a>
               </div>
             </div>
           </motion.div>
